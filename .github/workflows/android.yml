@@ -49,9 +49,14 @@ jobs:
       - name: Integration tests on emulator
         uses: reactivecircus/android-emulator-runner@v2
         with:
-          api-level: 33
+          api-level: 30
           arch: x86_64
-          target: google_apis
+          target: default
+          profile: Nexus 6
+          ram-size: 2048M
+          force-avd-creation: false
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim -camera-back none
+          disable-animations: true
           script: gradle connectedDebugAndroidTest --no-daemon
       - uses: actions/upload-artifact@v4
         if: always()
