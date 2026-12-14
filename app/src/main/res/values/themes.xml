@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.EWaste" parent="Theme.MaterialComponents.Light.DarkActionBar">
+        <item name="colorPrimary">@color/green_700</item>
+        <item name="colorPrimaryVariant">@color/green_900</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/amber_700</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:windowBackground">@color/surface</item>
+    </style>
+</resources>
